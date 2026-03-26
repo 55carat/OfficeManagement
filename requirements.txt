@@ -1,0 +1,5 @@
+nicegui[native]
+gspread
+google-auth
+pywebview
+cryptography
